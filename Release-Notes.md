@@ -1,3 +1,3 @@
 
-* 1.1.0 (2019-04-16)
-* 2019.0301.0
+* [1.1.0 (2019-04-16)](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.1.0)
+* [2019.0301.0](https://github.com/BCDA-APS/apstools/wiki/release-notes-2019.0301.0)
