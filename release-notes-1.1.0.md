@@ -1,5 +1,16 @@
 ## milestone-1.1.0
 
+It takes a couple steps to upgrade a conda installation from version 2019.nnnn to newer version 1.1.0
+
+- add a declaration of `apstools < 2000` in the `conda-meta/pinned` file in the conda environment
+- `conda update -c aps-anl-tag -c aps-anl-dev apstools` (should change to 1.1.0)
+
+It may still be necessary to uninstall and reinstall apstools to effect an update:
+
+    conda uninstall -y apstools
+    conda install -c aps-anl-tag -c aps-anl-dev apstools
+
+
 **milestone**: [milestone-1.1.0](https://api.github.com/repos/BCDA-APS/apstools/milestones/5)
 
 section | number
