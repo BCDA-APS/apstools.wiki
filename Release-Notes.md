@@ -1,3 +1,4 @@
+* [1.1.10 (2019-07-30)](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.1.10-2019-07-30)
 * [1.1.9 (2019-07-28)](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.1.9-2019-07-28)
 * [1.1.8 (2019-07-25)](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.1.8-2019-07-25)
 * [1.1.7 (2019-07-04)](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.1.7-2019-07-04)
