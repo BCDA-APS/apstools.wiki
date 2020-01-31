@@ -1,8 +1,6 @@
 ## 1.1.17
 
 * **date/time**: 2020-01-31 16:32:06.524098
-* **release**: 
-* **documentation**: [PDF]()
 * **milestone**: [1.1.17](https://api.github.com/repos/BCDA-APS/apstools/milestones/17)
 
 section | quantity
