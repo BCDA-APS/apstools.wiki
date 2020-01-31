@@ -1,14 +1,14 @@
 ## 1.1.17
 
-* **date/time**: 2020-01-31 16:32:06.524098
+* **date/time**: 2020-01-31 17:20:54.871694
 * **milestone**: [1.1.17](https://api.github.com/repos/BCDA-APS/apstools/milestones/17)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 2
+[New Tags](#tags) | 6
 [Pull Requests](#pull-requests) | 3
 [Issues](#issues) | 5
-[Commits](#commits) | 13
+[Commits](#commits) | 17
 
 ### Tags
 
@@ -16,6 +16,10 @@ tag | date | name
 -----  |  -----  |  -----
 [2499ec2](https://github.com/BCDA-APS/apstools/commit/2499ec25fd5513d7bb299a231baab9a178f7704a) | 2020-01-31 | 1.1.17rc1
 [5f267ce](https://github.com/BCDA-APS/apstools/commit/5f267ce767ff6d131501fe9a0c73c09e9a5fd386) | 2020-01-31 | 1.1.17rc2
+[d7ed82e](https://github.com/BCDA-APS/apstools/commit/d7ed82ef8c7747b74eac511ac1b8b1631d5a7dd2) | 2020-01-31 | 1.1.17rc3
+[9f7dd00](https://github.com/BCDA-APS/apstools/commit/9f7dd00c640a238bef18881e58835aa6867738da) | 2020-01-31 | 1.1.17rc4
+[75c649f](https://github.com/BCDA-APS/apstools/commit/75c649f8b9e0e51ff04cf865717487e78dea9901) | 2020-01-31 | 1.1.17rc5
+[4c8bd17](https://github.com/BCDA-APS/apstools/commit/4c8bd1754b2bfe04f4d4945e2637cce1abde5044) | 2020-01-31 | 1.1.17rc6
 
 ### Pull Requests
 
@@ -52,3 +56,7 @@ commit | date | message
 [9c7b728](https://github.com/BCDA-APS/apstools/commit/9c7b7281b4248c4d6983e2e49a2e9f61225c0dd6) | 2020-01-31 | DOC #279 typos
 [2499ec2](https://github.com/BCDA-APS/apstools/commit/2499ec25fd5513d7bb299a231baab9a178f7704a) | 2020-01-31 | MNT #279
 [5f267ce](https://github.com/BCDA-APS/apstools/commit/5f267ce767ff6d131501fe9a0c73c09e9a5fd386) | 2020-01-31 | need newer ophyd
+[d7ed82e](https://github.com/BCDA-APS/apstools/commit/d7ed82ef8c7747b74eac511ac1b8b1631d5a7dd2) | 2020-01-31 | MNT #280
+[9f7dd00](https://github.com/BCDA-APS/apstools/commit/9f7dd00c640a238bef18881e58835aa6867738da) | 2020-01-31 | MNT #280
+[75c649f](https://github.com/BCDA-APS/apstools/commit/75c649f8b9e0e51ff04cf865717487e78dea9901) | 2020-01-31 | MNT #280 not releasing today :(
+[4c8bd17](https://github.com/BCDA-APS/apstools/commit/4c8bd1754b2bfe04f4d4945e2637cce1abde5044) | 2020-01-31 | MNT #280 back-out epics-base requirement
