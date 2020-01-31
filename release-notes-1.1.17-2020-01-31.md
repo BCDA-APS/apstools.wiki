@@ -1,4 +1,4 @@
-## 1.1.17
+## 1.1.17rc6
 
 * **date/time**: 2020-01-31 17:20:54.871694
 * **milestone**: [1.1.17](https://api.github.com/repos/BCDA-APS/apstools/milestones/17)
