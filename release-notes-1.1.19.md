@@ -18,8 +18,7 @@ tag | date | name
 
 ### Pull Requests
 
-pull request | date | state | title
------  |  -----  |  -----  |  -----
+-- none --
 
 ### Issues
 
