@@ -14,7 +14,7 @@ section | quantity
 
 tag | date | name
 -----  |  -----  |  -----
-[173df5b](https://github.com/BCDA-APS/apstools/commit/173df5b8c319aad29ed69ecca94a72b46c032539) | 2020-02-15 | 1.1.19
+[2739dde](https://github.com/BCDA-APS/apstools/commit/2739dde0c7a0796e197bece7af65f114ccafb555) | 2020-02-18 | 1.1.19
 
 ### Pull Requests
 
