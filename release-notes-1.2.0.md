@@ -5,7 +5,7 @@
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
+[New Tags](#tags) | 1
 [Pull Requests](#pull-requests) | 1
 [Issues](#issues) | 9
 [Commits](#commits) | 16
