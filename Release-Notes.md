@@ -1,5 +1,6 @@
 release | date
 --- | ---
+[1.2.2](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.2.2) | 2020-05-06
 [1.2.1](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.2.1) | 2020-02-18
 [1.2.0](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.2.0) | 2020-02-18
 [1.1.19](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.1.19) | 2020-02-15
