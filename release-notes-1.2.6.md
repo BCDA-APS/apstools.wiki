@@ -1,20 +1,21 @@
-## 1.2.6rc2
+## 1.2.6
 
-* **date/time**: 2020-06-25 14:11:24.686358
-* **release**:
-* **milestone**: [1.2.6rc2](https://api.github.com/repos/BCDA-APS/apstools/milestones/24)
+* **date/time**: 2020-06-26 08:41:56.198685
+* **release**: 1.2.6
+* **milestone**: [1.2.6](https://api.github.com/repos/BCDA-APS/apstools/milestones/24)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 2
+[New Tags](#tags) | 3
 [Pull Requests](#pull-requests) | 3
 [Issues](#issues) | 4
-[Commits](#commits) | 13
+[Commits](#commits) | 16
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
+[13444a1](https://github.com/BCDA-APS/apstools/commit/13444a1101d9dfb07e069192554ec194f1ac683b) | 2020-06-26 | 1.2.6
 [5da7ab9](https://github.com/BCDA-APS/apstools/commit/5da7ab96cff5ea1628e59a2c016edf01da8a1883) | 2020-06-24 | 1.2.6rc1
 [1b62f15](https://github.com/BCDA-APS/apstools/commit/1b62f153e1e2b6cb7c5dab0b8b66fb5e01795e22) | 2020-06-25 | 1.2.6rc2
 
@@ -52,3 +53,6 @@ commit | date | message
 [2179d62](https://github.com/BCDA-APS/apstools/commit/2179d62f603d2006006a87f7992307be17adc74a) | 2020-06-25 | TST #330
 [54e098b](https://github.com/BCDA-APS/apstools/commit/54e098bfb651336fb5020d77603682f28405a1b0) | 2020-06-25 | Merge pull request #331 from BCDA-APS/330-listruns
 [1b62f15](https://github.com/BCDA-APS/apstools/commit/1b62f153e1e2b6cb7c5dab0b8b66fb5e01795e22) | 2020-06-25 | DOC
+[fbd88c7](https://github.com/BCDA-APS/apstools/commit/fbd88c730058a0d738e0afb925bda46b64e5e48d) | 2020-06-25 | DOC
+[6cc4df4](https://github.com/BCDA-APS/apstools/commit/6cc4df43628d6fdddb07ee7a62e91f79372c046f) | 2020-06-26 | TST resolve LGTM finding
+[13444a1](https://github.com/BCDA-APS/apstools/commit/13444a1101d9dfb07e069192554ec194f1ac683b) | 2020-06-26 | DOC for release 1.2.6
