@@ -1,19 +1,23 @@
-## 1.3.0rc1
+## 1.3.0rc3
 
-* **date/time**: 2020-07-11 21:02:31.499659
-* **release**: 1.3.0rc1
+* **date/time**: 2020-07-11 22:40:25.274648
+* **documentation**: [PDF]()
 * **milestone**: [1.3.0](https://api.github.com/repos/BCDA-APS/apstools/milestones/26)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
+[New Tags](#tags) | 3
 [Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 10
-[Commits](#commits) | 103
+[Commits](#commits) | 109
 
 ### Tags
 
--- none --
+tag | date | name
+-----  |  -----  |  -----
+[29c1c0b](https://github.com/BCDA-APS/apstools/commit/29c1c0b96956c0500a11a67e482f8a7443e66f70) | 2020-07-12 | 1.3.0rc1
+[297c9e4](https://github.com/BCDA-APS/apstools/commit/297c9e4749ab57650f40e142ba0d8ac32221caf4) | 2020-07-12 | 1.3.0rc2
+[52a4014](https://github.com/BCDA-APS/apstools/commit/52a40146796c31cd9b40d6fd98271d4645d3eadd) | 2020-07-12 | 1.3.0rc3
 
 ### Pull Requests
 
@@ -146,3 +150,9 @@ commit | date | message
 [893a384](https://github.com/BCDA-APS/apstools/commit/893a384b21b1a52c8f4f7f5ab65d9aa6fbf7fb10) | 2020-07-12 | DOC #332
 [d4944c6](https://github.com/BCDA-APS/apstools/commit/d4944c62d75e1f6466d0c5a0c11f30f5a217297e) | 2020-07-12 | TST #332 Codacy
 [4478cb8](https://github.com/BCDA-APS/apstools/commit/4478cb8b43d652c01fdb4a2b410b670051b71532) | 2020-07-12 | Merge pull request #344 from BCDA-APS/332-listruns
+[f3dea35](https://github.com/BCDA-APS/apstools/commit/f3dea35d50d95092fb0a4274bd6df58422c7123a) | 2020-07-12 | DOC release 1.3.0rc1
+[29c1c0b](https://github.com/BCDA-APS/apstools/commit/29c1c0b96956c0500a11a67e482f8a7443e66f70) | 2020-07-12 | Merge branch 'master' of https://github.com/BCDA-APS/apstools
+[6de071a](https://github.com/BCDA-APS/apstools/commit/6de071ae00f74124be5f4cb3eab5022d09d11fc8) | 2020-07-12 | MNT #346
+[fc84fa0](https://github.com/BCDA-APS/apstools/commit/fc84fa09051bd567327dd21344599451f0d9243e) | 2020-07-12 | MNT #346
+[297c9e4](https://github.com/BCDA-APS/apstools/commit/297c9e4749ab57650f40e142ba0d8ac32221caf4) | 2020-07-12 | DOC 1.3.0rc2
+[52a4014](https://github.com/BCDA-APS/apstools/commit/52a40146796c31cd9b40d6fd98271d4645d3eadd) | 2020-07-12 | PKG #347
