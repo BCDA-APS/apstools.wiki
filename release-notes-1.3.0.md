@@ -1,15 +1,15 @@
-## 1.3.0rc3
+## 1.3.0rc5
 
-* **date/time**: 2020-07-11 22:40:25.274648
-* **documentation**: [PDF]()
+* **date/time**: 2020-07-13 15:16:24.903338
+* **release**: 1.3.0rc5
 * **milestone**: [1.3.0](https://api.github.com/repos/BCDA-APS/apstools/milestones/26)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 3
+[New Tags](#tags) | 5
 [Pull Requests](#pull-requests) | 4
-[Issues](#issues) | 10
-[Commits](#commits) | 109
+[Issues](#issues) | 15
+[Commits](#commits) | 114
 
 ### Tags
 
@@ -18,6 +18,8 @@ tag | date | name
 [29c1c0b](https://github.com/BCDA-APS/apstools/commit/29c1c0b96956c0500a11a67e482f8a7443e66f70) | 2020-07-12 | 1.3.0rc1
 [297c9e4](https://github.com/BCDA-APS/apstools/commit/297c9e4749ab57650f40e142ba0d8ac32221caf4) | 2020-07-12 | 1.3.0rc2
 [52a4014](https://github.com/BCDA-APS/apstools/commit/52a40146796c31cd9b40d6fd98271d4645d3eadd) | 2020-07-12 | 1.3.0rc3
+[1106213](https://github.com/BCDA-APS/apstools/commit/110621321c0e4fecd5926316357b07720e9b1286) | 2020-07-13 | 1.3.0rc4
+[2fbd6e6](https://github.com/BCDA-APS/apstools/commit/2fbd6e6ce1ae9514b117832963817c1f8adbc84b) | 2020-07-13 | 1.3.0rc5
 
 ### Pull Requests
 
@@ -42,6 +44,11 @@ issue | date | title
 [#340](https://github.com/BCDA-APS/apstools/issues/340) | 2020-07-06 | update copyright year to 2020
 [#341](https://github.com/BCDA-APS/apstools/issues/341) | 2020-07-11 | tools to summarize activity
 [#343](https://github.com/BCDA-APS/apstools/issues/343) | 2020-07-11 | review and update requirements
+[#346](https://github.com/BCDA-APS/apstools/issues/346) | 2020-07-12 | publish fails to push conda packages
+[#347](https://github.com/BCDA-APS/apstools/issues/347) | 2020-07-12 | some apbss files not published
+[#349](https://github.com/BCDA-APS/apstools/issues/349) | 2020-07-13 | apsbss: add "next" subcommand
+[#350](https://github.com/BCDA-APS/apstools/issues/350) | 2020-07-13 | apsbss: clarify meaning of reported dates
+[#351](https://github.com/BCDA-APS/apstools/issues/351) | 2020-07-13 | apsbss: put raw info into PV
 
 ### Commits
 
@@ -156,3 +163,8 @@ commit | date | message
 [fc84fa0](https://github.com/BCDA-APS/apstools/commit/fc84fa09051bd567327dd21344599451f0d9243e) | 2020-07-12 | MNT #346
 [297c9e4](https://github.com/BCDA-APS/apstools/commit/297c9e4749ab57650f40e142ba0d8ac32221caf4) | 2020-07-12 | DOC 1.3.0rc2
 [52a4014](https://github.com/BCDA-APS/apstools/commit/52a40146796c31cd9b40d6fd98271d4645d3eadd) | 2020-07-12 | PKG #347
+[90deb88](https://github.com/BCDA-APS/apstools/commit/90deb88614da96d392ec03c538909ed833d8e735) | 2020-07-13 | fixes #349 fixes #350
+[bb29bf3](https://github.com/BCDA-APS/apstools/commit/bb29bf3dd4da47d6ddf330f25f1e77ec74d79b69) | 2020-07-13 | DOC #349 #350
+[1106213](https://github.com/BCDA-APS/apstools/commit/110621321c0e4fecd5926316357b07720e9b1286) | 2020-07-13 | fixes #351
+[62f815e](https://github.com/BCDA-APS/apstools/commit/62f815ee572970d40a21197aeafcfe5149dc8a18) | 2020-07-13 | TST Codacy
+[2fbd6e6](https://github.com/BCDA-APS/apstools/commit/2fbd6e6ce1ae9514b117832963817c1f8adbc84b) | 2020-07-13 | TST Codacy
