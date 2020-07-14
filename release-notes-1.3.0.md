@@ -1,20 +1,21 @@
-## 1.3.0rc5
+## 1.3.0
 
-* **date/time**: 2020-07-13 15:16:24.903338
-* **release**: 1.3.0rc5
+* **date/time**: 2020-07-14 10:16:51.278108
+* **release**: 1.3.0
 * **milestone**: [1.3.0](https://api.github.com/repos/BCDA-APS/apstools/milestones/26)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 5
+[New Tags](#tags) | 6
 [Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 15
-[Commits](#commits) | 114
+[Commits](#commits) | 120
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
+[0d6355b](https://github.com/BCDA-APS/apstools/commit/0d6355b06f736cb20875435b870d4046cc4f8ff9) | 2020-07-14 | 1.3.0
 [29c1c0b](https://github.com/BCDA-APS/apstools/commit/29c1c0b96956c0500a11a67e482f8a7443e66f70) | 2020-07-12 | 1.3.0rc1
 [297c9e4](https://github.com/BCDA-APS/apstools/commit/297c9e4749ab57650f40e142ba0d8ac32221caf4) | 2020-07-12 | 1.3.0rc2
 [52a4014](https://github.com/BCDA-APS/apstools/commit/52a40146796c31cd9b40d6fd98271d4645d3eadd) | 2020-07-12 | 1.3.0rc3
@@ -168,3 +169,9 @@ commit | date | message
 [1106213](https://github.com/BCDA-APS/apstools/commit/110621321c0e4fecd5926316357b07720e9b1286) | 2020-07-13 | fixes #351
 [62f815e](https://github.com/BCDA-APS/apstools/commit/62f815ee572970d40a21197aeafcfe5149dc8a18) | 2020-07-13 | TST Codacy
 [2fbd6e6](https://github.com/BCDA-APS/apstools/commit/2fbd6e6ce1ae9514b117832963817c1f8adbc84b) | 2020-07-13 | TST Codacy
+[88514cb](https://github.com/BCDA-APS/apstools/commit/88514cb5d1265abf9af60d194e468c9c4a227702) | 2020-07-14 | DOC for release 1.3.0
+[ddab3c9](https://github.com/BCDA-APS/apstools/commit/ddab3c9fddc5af10c6bb4632f3e025ab6f5383ed) | 2020-07-14 | DOC
+[09d644b](https://github.com/BCDA-APS/apstools/commit/09d644b26477ea38b2ed031e4140c8c5da70f227) | 2020-07-14 | MNT omit from read()
+[12e8de9](https://github.com/BCDA-APS/apstools/commit/12e8de9d1e81543f4d63b0fb05ed32152ab5354d) | 2020-07-14 | MNT define "now"
+[3aa5de9](https://github.com/BCDA-APS/apstools/commit/3aa5de94dea9ded29f90a8c6f378c7f28d5bb654) | 2020-07-14 | MNT consistency
+[0d6355b](https://github.com/BCDA-APS/apstools/commit/0d6355b06f736cb20875435b870d4046cc4f8ff9) | 2020-07-14 | MNT as exectuable
