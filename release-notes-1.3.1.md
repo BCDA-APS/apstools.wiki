@@ -1,19 +1,21 @@
 ## 1.3.1rc1
 
-* **date/time**: 2020-07-18 16:38:55.040187
+* **date/time**: 2020-07-18 17:09:54.289163
 * **release**: 1.3.1rc1
 * **milestone**: [1.3.1](https://api.github.com/repos/BCDA-APS/apstools/milestones/27)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
+[New Tags](#tags) | 1
 [Pull Requests](#pull-requests) | 11
 [Issues](#issues) | 12
-[Commits](#commits) | 38
+[Commits](#commits) | 39
 
 ### Tags
 
--- none --
+tag | date | name
+-----  |  -----  |  -----
+[e6b17b1](https://github.com/BCDA-APS/apstools/commit/e6b17b1be13d73c22fcc2180f5a9fd5c1d6d06ea) | 2020-07-18 | 1.3.1rc1
 
 ### Pull Requests
 
@@ -90,3 +92,4 @@ commit | date | message
 [4bf5fd3](https://github.com/BCDA-APS/apstools/commit/4bf5fd3826542e3925922f7aec3ad94abe546dfb) | 2020-07-18 | Merge pull request #375 from BCDA-APS/352-PVs
 [14c3022](https://github.com/BCDA-APS/apstools/commit/14c302207084ba8b34c1af2fb2d05ce2b308126d) | 2020-07-18 | DOC #357 example shell scripts
 [add1b69](https://github.com/BCDA-APS/apstools/commit/add1b693e7b7d900a5494fa10980821098df9f9f) | 2020-07-18 | Merge pull request #376 from BCDA-APS/357-examples
+[e6b17b1](https://github.com/BCDA-APS/apstools/commit/e6b17b1be13d73c22fcc2180f5a9fd5c1d6d06ea) | 2020-07-18 | DOC 1.3.1rc1
