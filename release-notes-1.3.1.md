@@ -1,21 +1,22 @@
-## 1.3.1rc1
+## 1.3.1rc2
 
-* **date/time**: 2020-07-18 17:09:54.289163
-* **release**: 1.3.1rc1
+* **date/time**: 2020-07-18 17:46:41.680170
+* **release**: 1.3.1rc2
 * **milestone**: [1.3.1](https://api.github.com/repos/BCDA-APS/apstools/milestones/27)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 1
-[Pull Requests](#pull-requests) | 11
-[Issues](#issues) | 12
-[Commits](#commits) | 39
+[New Tags](#tags) | 2
+[Pull Requests](#pull-requests) | 12
+[Issues](#issues) | 13
+[Commits](#commits) | 42
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
 [e6b17b1](https://github.com/BCDA-APS/apstools/commit/e6b17b1be13d73c22fcc2180f5a9fd5c1d6d06ea) | 2020-07-18 | 1.3.1rc1
+[5d5f9ec](https://github.com/BCDA-APS/apstools/commit/5d5f9ec557450b6fb7310609483a38f760133500) | 2020-07-18 | 1.3.1rc2
 
 ### Pull Requests
 
@@ -32,6 +33,7 @@ pull request | date | state | title
 [#374](https://github.com/BCDA-APS/apstools/pull/374) | 2020-07-18 | merged | apsbss_ophyd: addDeviceDataAsStream() from USAXS
 [#375](https://github.com/BCDA-APS/apstools/pull/375) | 2020-07-18 | merged | apsbss: add PVs for numbers of users
 [#376](https://github.com/BCDA-APS/apstools/pull/376) | 2020-07-18 | merged | apsbss: example beam line-specific shell scripts
+[#378](https://github.com/BCDA-APS/apstools/pull/378) | 2020-07-18 | merged | apsbss_ioc.sh: add checkup (enables a keep-alive feature for the IOC)
 
 ### Issues
 
@@ -49,6 +51,7 @@ issue | date | title
 [#365](https://github.com/BCDA-APS/apstools/issues/365) | 2020-07-16 | demo notebook of darks, images, flats has new URL
 [#366](https://github.com/BCDA-APS/apstools/issues/366) | 2020-07-18 | apsbss: move ophyd requirement from main
 [#370](https://github.com/BCDA-APS/apstools/issues/370) | 2020-07-18 | use environments.yml to setup for travis-ci
+[#377](https://github.com/BCDA-APS/apstools/issues/377) | 2020-07-18 | apsbss_ioc.sh: add checkup command
 
 ### Commits
 
@@ -93,3 +96,6 @@ commit | date | message
 [14c3022](https://github.com/BCDA-APS/apstools/commit/14c302207084ba8b34c1af2fb2d05ce2b308126d) | 2020-07-18 | DOC #357 example shell scripts
 [add1b69](https://github.com/BCDA-APS/apstools/commit/add1b693e7b7d900a5494fa10980821098df9f9f) | 2020-07-18 | Merge pull request #376 from BCDA-APS/357-examples
 [e6b17b1](https://github.com/BCDA-APS/apstools/commit/e6b17b1be13d73c22fcc2180f5a9fd5c1d6d06ea) | 2020-07-18 | DOC 1.3.1rc1
+[c4a9002](https://github.com/BCDA-APS/apstools/commit/c4a90021bdaf6478dc46961eedb95e5834d129f9) | 2020-07-18 | ENH #377
+[26b87b3](https://github.com/BCDA-APS/apstools/commit/26b87b399116d5ee71dcf9fefea2549e5f711c60) | 2020-07-18 | DOC #377
+[5d5f9ec](https://github.com/BCDA-APS/apstools/commit/5d5f9ec557450b6fb7310609483a38f760133500) | 2020-07-18 | Merge pull request #378 from BCDA-APS/377-checkup
