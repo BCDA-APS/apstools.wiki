@@ -1,7 +1,7 @@
 ## 1.3.1
 
 * **date/time**: 2020-07-18 19:11:45.349933
-* **release**: 1.3.1
+* **release**: [1.3.1](https://github.com/BCDA-APS/apstools/releases/tag/1.3.1)
 * **milestone**: [1.3.1](https://api.github.com/repos/BCDA-APS/apstools/milestones/27)
 
 section | quantity
