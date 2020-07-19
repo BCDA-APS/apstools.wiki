@@ -1,20 +1,21 @@
-## 1.3.1rc2
+## 1.3.1
 
-* **date/time**: 2020-07-18 17:46:41.680170
-* **release**: 1.3.1rc2
+* **date/time**: 2020-07-18 19:11:45.349933
+* **release**: 1.3.1
 * **milestone**: [1.3.1](https://api.github.com/repos/BCDA-APS/apstools/milestones/27)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 2
+[New Tags](#tags) | 3
 [Pull Requests](#pull-requests) | 12
 [Issues](#issues) | 13
-[Commits](#commits) | 42
+[Commits](#commits) | 44
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
+[9445463](https://github.com/BCDA-APS/apstools/commit/944546340b4d45723f5f69f772b8e98fc4f8c062) | 2020-07-18 | 1.3.1
 [e6b17b1](https://github.com/BCDA-APS/apstools/commit/e6b17b1be13d73c22fcc2180f5a9fd5c1d6d06ea) | 2020-07-18 | 1.3.1rc1
 [5d5f9ec](https://github.com/BCDA-APS/apstools/commit/5d5f9ec557450b6fb7310609483a38f760133500) | 2020-07-18 | 1.3.1rc2
 
@@ -99,3 +100,5 @@ commit | date | message
 [c4a9002](https://github.com/BCDA-APS/apstools/commit/c4a90021bdaf6478dc46961eedb95e5834d129f9) | 2020-07-18 | ENH #377
 [26b87b3](https://github.com/BCDA-APS/apstools/commit/26b87b399116d5ee71dcf9fefea2549e5f711c60) | 2020-07-18 | DOC #377
 [5d5f9ec](https://github.com/BCDA-APS/apstools/commit/5d5f9ec557450b6fb7310609483a38f760133500) | 2020-07-18 | Merge pull request #378 from BCDA-APS/377-checkup
+[dda874a](https://github.com/BCDA-APS/apstools/commit/dda874acc095d2c82bd521f477a3874a6cfcf6fd) | 2020-07-18 | TST Codacy
+[9445463](https://github.com/BCDA-APS/apstools/commit/944546340b4d45723f5f69f772b8e98fc4f8c062) | 2020-07-18 | TST Codacy
