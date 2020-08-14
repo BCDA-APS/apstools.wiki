@@ -1,20 +1,21 @@
-## 1.3.4rc1
+## 1.3.4
 
-* **date/time**: 2020-08-08 00:42:50.837624
-* **release**: 1.3.4rc1
+* **date/time**: 2020-08-14 00:37:41.855366
+* **release**: [1.3.4](https://github.com/BCDA-APS/apstools/releases/tag/1.3.4)
 * **milestone**: [1.3.4](https://api.github.com/repos/BCDA-APS/apstools/milestones/30)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 1
+[New Tags](#tags) | 2
 [Pull Requests](#pull-requests) | 8
 [Issues](#issues) | 8
-[Commits](#commits) | 34
+[Commits](#commits) | 35
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
+[76cf705](https://github.com/BCDA-APS/apstools/commit/76cf7055be2d359a58bc559109d9042e977f6391) | 2020-08-14 | 1.3.4
 [a705c08](https://github.com/BCDA-APS/apstools/commit/a705c084debdb750f5d24727e7c6bcf7995fcee3) | 2020-08-08 | 1.3.4rc1
 
 ### Pull Requests
@@ -81,3 +82,4 @@ commit | date | message
 [76c3201](https://github.com/BCDA-APS/apstools/commit/76c3201b1830b5ebc4ce843806694285b01a17d6) | 2020-08-08 | DOC #386
 [b15e09b](https://github.com/BCDA-APS/apstools/commit/b15e09b3fb72bdf75ec9fabc7f03eafb36e300bf) | 2020-08-08 | Merge pull request #400 from BCDA-APS/386-apsbss-warnings
 [a705c08](https://github.com/BCDA-APS/apstools/commit/a705c084debdb750f5d24727e7c6bcf7995fcee3) | 2020-08-08 | DOC prepare for 1.3.4rc1
+[76cf705](https://github.com/BCDA-APS/apstools/commit/76cf7055be2d359a58bc559109d9042e977f6391) | 2020-08-14 | for 1.3.4
