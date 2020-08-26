@@ -1,20 +1,21 @@
-## 1.3.5rc1
+## 1.3.5
 
-* **date/time**: 2020-08-25 23:41:38.955283
-* **release**: 1.3.5rc1
+* **date/time**: 2020-08-26 00:00:09.005304
+* **release**: [1.3.5](https://github.com/BCDA-APS/apstools/releases/tag/1.3.5)
 * **milestone**: [1.3.5](https://api.github.com/repos/BCDA-APS/apstools/milestones/31)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 1
+[New Tags](#tags) | 2
 [Pull Requests](#pull-requests) | 3
 [Issues](#issues) | 3
-[Commits](#commits) | 12
+[Commits](#commits) | 13
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
+[1edb06d](https://github.com/BCDA-APS/apstools/commit/1edb06d9bcca495e7c4d53f2868f5aede799f372) | 2020-08-26 | 1.3.5
 [795db0c](https://github.com/BCDA-APS/apstools/commit/795db0c4f0d9706a8f2ea9374b76118695480325) | 2020-08-26 | 1.3.5rc1
 
 ### Pull Requests
@@ -49,3 +50,4 @@ commit | date | message
 [6b6d1bf](https://github.com/BCDA-APS/apstools/commit/6b6d1bfc36e7f5d4438b6bd3c84dee77587835df) | 2020-08-26 | DOC #401
 [71e387d](https://github.com/BCDA-APS/apstools/commit/71e387d897153edae073643965f37db8ed82e204) | 2020-08-26 | Merge pull request #406 from BCDA-APS/401-trim_plot
 [795db0c](https://github.com/BCDA-APS/apstools/commit/795db0c4f0d9706a8f2ea9374b76118695480325) | 2020-08-26 | DOC 1.3.5rc1
+[1edb06d](https://github.com/BCDA-APS/apstools/commit/1edb06d9bcca495e7c4d53f2868f5aede799f372) | 2020-08-26 | DOC 1.3.5
