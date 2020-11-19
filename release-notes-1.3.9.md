@@ -1,22 +1,23 @@
-## 1.3.9rc1
+## 1.3.9
 
-* **date/time**: 2020-11-19 16:15:22.761400
-* **release**: [1.3.9rc1](https://github.com/BCDA-APS/apstools/releases/tag/1.3.9)
+* **date/time**: 2020-11-19 16:42:41.433316
+* **release**: [1.3.9](https://github.com/BCDA-APS/apstools/releases/tag/1.3.9)
 * **documentation**: https://apstools.readthedocs.io
 * **milestone**: [1.3.9](https://api.github.com/repos/BCDA-APS/apstools/milestones/36)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 1
+[New Tags](#tags) | 2
 [Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 6
-[Commits](#commits) | 31
+[Commits](#commits) | 33
 
 ### Tags
 
 tag | date | commit
 -----  |  -----  |  -----
 [1.3.9rc1](https://github.com/BCDA-APS/apstools/releases/tag/1.3.9rc1) | 2020-11-19 | [c0b1b06](https://github.com/BCDA-APS/apstools/commit/c0b1b0681da84ac0193e24d078c8360e2672b105)
+[1.3.9](https://github.com/BCDA-APS/apstools/releases/tag/1.3.9) | 2020-11-19 | [bf73588](https://github.com/BCDA-APS/apstools/commit/bf7358839af9949fc8e4eb6c9a7cd023b1101088)
 
 ### Pull Requests
 
@@ -42,6 +43,8 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[bf73588](https://github.com/BCDA-APS/apstools/commit/bf7358839af9949fc8e4eb6c9a7cd023b1101088) | 2020-11-19 | DOC 1.3.9
+[bf38f33](https://github.com/BCDA-APS/apstools/commit/bf38f334e58f32c52a84cd74a33a14ce7310caaf) | 2020-11-19 | CI rename the workflow
 [c0b1b06](https://github.com/BCDA-APS/apstools/commit/c0b1b0681da84ac0193e24d078c8360e2672b105) | 2020-11-19 | DOC 1.3.9rc1
 [d0a36c1](https://github.com/BCDA-APS/apstools/commit/d0a36c1e85e1f89ebcb4fde8e2bc09bc73007d7a) | 2020-11-19 | DOC update
 [2719b2e](https://github.com/BCDA-APS/apstools/commit/2719b2e12c90fd4fa8f7e6c8a4b585a7189ea6fc) | 2020-11-19 | PKG update publishing
