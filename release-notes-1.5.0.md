@@ -1,7 +1,7 @@
 ## 1.5.0
 
 * **date/time**: 2021-04-02 15:54:02.416191
-* **release**: [1.4.1](https://github.com/BCDA-APS/apstools/releases/tag/1.4.1)
+* **release**: [1.5.0](https://github.com/BCDA-APS/apstools/releases/tag/1.5.0)
 * **documentation**: https://apstools.readthedocs.io
 * **milestone**: [1.5.0](https://api.github.com/repos/BCDA-APS/apstools/milestones/38)
 
