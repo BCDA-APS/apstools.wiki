@@ -1,20 +1,22 @@
 ## 1.5.1
 
-* **date/time**: 2021-07-22 14:14:26.774037
+* **date/time**: 2021-07-22 16:24:16.244622
 * **release**: [1.5.1](https://github.com/BCDA-APS/apstools/releases/tag/1.5.1)
 * **documentation**: https://apstools.readthedocs.io
 * **milestone**: [1.5.1](https://api.github.com/repos/BCDA-APS/apstools/milestones/39)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
+[New Tags](#tags) | 1
 [Pull Requests](#pull-requests) | 4
-[Issues](#issues) | 7
-[Commits](#commits) | 37
+[Issues](#issues) | 8
+[Commits](#commits) | 39
 
 ### Tags
 
--- none --
+tag | date | commit
+-----  |  -----  |  -----
+[1.5.1](https://github.com/BCDA-APS/apstools/releases/tag/1.5.1) | 2021-07-22 | [0d3a7a2](https://github.com/BCDA-APS/apstools/commit/0d3a7a2ca2305bc6a5d32be1def333f14352f07e)
 
 ### Pull Requests
 
@@ -29,6 +31,7 @@ pull request | date | state | title
 
 issue | date | title
 -----  |  -----  |  -----
+[#524](https://github.com/BCDA-APS/apstools/issues/524) | 2021-07-22 | conda build needs channels
 [#502](https://github.com/BCDA-APS/apstools/issues/502) | 2021-07-21 | find_devices() from polartools.utils
 [#522](https://github.com/BCDA-APS/apstools/issues/522) | 2021-07-16 | deprecate devices.ProcessController
 [#494](https://github.com/BCDA-APS/apstools/issues/494) | 2021-07-09 | Add a config file for RTD
@@ -41,6 +44,8 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[0d3a7a2](https://github.com/BCDA-APS/apstools/commit/0d3a7a2ca2305bc6a5d32be1def333f14352f07e) | 2021-07-22 | MNT #524
+[3140d07](https://github.com/BCDA-APS/apstools/commit/3140d0751e406a1619238ae0cd3c07c06424b028) | 2021-07-22 | MNT #524
 [181c117](https://github.com/BCDA-APS/apstools/commit/181c1177a60dbe87ba37e4135fdf1e5f7bd8a132) | 2021-07-22 | Merge pull request #523 from BCDA-APS/1.5.1-release-notes
 [01ea791](https://github.com/BCDA-APS/apstools/commit/01ea791e8ce1a520fc1dfbf18ec6f567e5920a3b) | 2021-07-22 | DOC #523
 [f6c17b9](https://github.com/BCDA-APS/apstools/commit/f6c17b9752757e96d35b0a428e98ae2ee5f274b6) | 2021-07-22 | Merge remote-tracking branch 'origin/main' into 1.5.1-release-notes
