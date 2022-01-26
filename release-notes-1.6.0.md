@@ -1,7 +1,7 @@
 ## 1.6.0
 
 * **date/time**: 2022-01-20 23:11:55.594151
-* **release**: [](https://github.com/BCDA-APS/apstools/releases/tag/1.6.0)
+* **release**: [1.6.0](https://github.com/BCDA-APS/apstools/releases/tag/1.6.0)
 * **documentation**: https://bcda-aps.github.io/apstools/
 * **milestone**: [1.6.0](https://api.github.com/repos/BCDA-APS/apstools/milestones/42)
 
