@@ -1,21 +1,22 @@
 ## 1.6.2
 
-* **date/time**: 2022-07-06 15:18:33.424929
-* **release**: [1.6.2rc0](https://github.com/BCDA-APS/apstools/releases/tag/1.6.2rc0)
+* **date/time**: 2022-07-06 15:48:20.439272
+* **release**: [1.6.2](https://github.com/BCDA-APS/apstools/releases/tag/1.6.2)
 * **documentation**: https://bcda-aps.github.io/apstools/
 * **milestone**: [1.6.2](https://api.github.com/repos/BCDA-APS/apstools/milestones/45)
 
 section | quantity
 ---  |  ---
-[New Tags](#tags) | 1
+[New Tags](#tags) | 2
 [Pull Requests](#pull-requests) | 10
 [Issues](#issues) | 13
-[Commits](#commits) | 94
+[Commits](#commits) | 97
 
 ### Tags
 
 tag | date | commit
 ---  |  ---  |  ---
+[1.6.2](https://github.com/BCDA-APS/apstools/releases/tag/1.6.2) | 2022-07-06 | [3c02dad](https://github.com/BCDA-APS/apstools/commit/3c02dad29dc5792441b1acb54eb205c03204aefc)
 [1.6.2rc0](https://github.com/BCDA-APS/apstools/releases/tag/1.6.2rc0) | 2022-07-06 | [a654ec1](https://github.com/BCDA-APS/apstools/commit/a654ec1ed4c9e42828c6faf3219621c56eb83652)
 
 ### Pull Requests
@@ -55,6 +56,9 @@ issue | date | label(s) | title
 
 commit | date | message
 ---  |  ---  |  ---
+[3c02dad](https://github.com/BCDA-APS/apstools/commit/3c02dad29dc5792441b1acb54eb205c03204aefc) | 2022-07-06 | DOC 1.6.2 release date
+[eb033fa](https://github.com/BCDA-APS/apstools/commit/eb033fa27cc68ab2729724d95179325679b88b85) | 2022-07-06 | DOC 1.6.2
+[1948917](https://github.com/BCDA-APS/apstools/commit/194891724e0a9b48f1bb5422afe556f11a3dd227) | 2022-07-06 | DOC 1.6.2
 [a654ec1](https://github.com/BCDA-APS/apstools/commit/a654ec1ed4c9e42828c6faf3219621c56eb83652) | 2022-07-06 | DOC 1.6.2
 [f393bb3](https://github.com/BCDA-APS/apstools/commit/f393bb343fa54f75d44cc0b91783fc71d82a1fc3) | 2022-07-06 | Merge pull request #669 from BCDA-APS/dependabot/pip/pygments-2.7.4
 [a9ae433](https://github.com/BCDA-APS/apstools/commit/a9ae433227028c2afa5b0c2bf218071d927b9bee) | 2022-07-06 | Bump pygments from 2.6.1 to 2.7.4
