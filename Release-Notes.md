@@ -1,5 +1,6 @@
 release | date
 --- | ---
+[1.6.4](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.6.4) | 2022-10-03
 [1.6.3](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.6.3) | 2022-08-15
 [1.6.2](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.6.2) | 2022-07-06
 [1.6.1](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.6.1) | 2022-01-26
