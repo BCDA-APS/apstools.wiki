@@ -1,13 +1,13 @@
 ## 1.6.6
 
-* **date/time**: 2022-10-13 10:45:06.910017
-* **release**: [1.6.6](https://github.com/BCDA-APS/apstools/releases/tag/1.6.6rc1)
+* **date/time**: 2022-10-13 10:56:33.424783
+* **release**: [1.6.6](https://github.com/BCDA-APS/apstools/releases/tag/1.6.6)
 * **documentation**: https://bcda-aps.github.io/apstools/
 * **milestone**: [1.6.6](https://api.github.com/repos/BCDA-APS/apstools/milestones/49)
 
 section | quantity
 ---  |  ---
-[New Tags](#tags) | 7
+[New Tags](#tags) | 8
 [Pull Requests](#pull-requests) | 5
 [Issues](#issues) | 5
 [Commits](#commits) | 32
@@ -16,6 +16,7 @@ section | quantity
 
 tag | date | commit
 ---  |  ---  |  ---
+[1.6.6](https://github.com/BCDA-APS/apstools/releases/tag/1.6.6) | 2022-10-13 | [97970d1](https://github.com/BCDA-APS/apstools/commit/97970d180c8b9b8a6119ff12c5505884f9b63bac)
 [1.6.6rc1](https://github.com/BCDA-APS/apstools/releases/tag/1.6.6rc1) | 2022-10-13 | [7f1365d](https://github.com/BCDA-APS/apstools/commit/7f1365db13d28f98a74291aa0eafca7956db2387)
 [1.6.5rc5](https://github.com/BCDA-APS/apstools/releases/tag/1.6.5rc5) | 2022-10-04 | [862542c](https://github.com/BCDA-APS/apstools/commit/862542c91fc3c0ce082b1554398d2d2f66b76dab)
 [1.6.5rc4](https://github.com/BCDA-APS/apstools/releases/tag/1.6.5rc4) | 2022-10-04 | [c52de89](https://github.com/BCDA-APS/apstools/commit/c52de8902827955160e56ff25a9345559422784a)
