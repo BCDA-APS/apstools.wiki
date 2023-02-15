@@ -1,21 +1,22 @@
-## 1.6.11rc1
+## 1.6.11
 
-* **date/time**: 2023-02-15 11:00:41.744102
-* **release**: [1.6.11rc1](https://github.com/BCDA-APS/apstools/releases/tag/1.6.11)
+* **date/time**: 2023-02-15 11:26:32.477904
+* **release**: [1.6.11](https://github.com/BCDA-APS/apstools/releases/tag/1.6.11)
 * **documentation**: https://bcda-aps.github.io/apstools/latest/
 * **milestone**: [1.6.11](https://api.github.com/repos/BCDA-APS/apstools/milestones/50)
 
 section | quantity
 ---  |  ---
-[New Tags](#tags) | 1
+[New Tags](#tags) | 2
 [Pull Requests](#pull-requests) | 11
 [Issues](#issues) | 10
-[Commits](#commits) | 166
+[Commits](#commits) | 167
 
 ### Tags
 
 tag | date | commit
 ---  |  ---  |  ---
+[1.6.11](https://github.com/BCDA-APS/apstools/releases/tag/1.6.11) | 2023-02-15 | [ee19f55](https://github.com/BCDA-APS/apstools/commit/ee19f55e1ec853e29bc6b0a92bd60fe40b9c7819)
 [1.6.11rc1](https://github.com/BCDA-APS/apstools/releases/tag/1.6.11rc1) | 2023-02-15 | [aaef591](https://github.com/BCDA-APS/apstools/commit/aaef5918992405aae3b3d1cb19b9508e009087ae)
 
 ### Pull Requests
@@ -53,6 +54,7 @@ issue | date | label(s) | title
 
 commit | date | message
 ---  |  ---  |  ---
+[ee19f55](https://github.com/BCDA-APS/apstools/commit/ee19f55e1ec853e29bc6b0a92bd60fe40b9c7819) | 2023-02-15 | DOC 1.6.11
 [aaef591](https://github.com/BCDA-APS/apstools/commit/aaef5918992405aae3b3d1cb19b9508e009087ae) | 2023-02-15 | Merge pull request #800 from BCDA-APS/799-Struck-3820
 [20e6722](https://github.com/BCDA-APS/apstools/commit/20e672226bc631199902ab28fdff833587c1f619) | 2023-02-15 | STY #799 sort
 [3654a8c](https://github.com/BCDA-APS/apstools/commit/3654a8c6ffaf9dd558abb92f40a5b85a91712623) | 2023-02-15 | STY #799 whitespace
