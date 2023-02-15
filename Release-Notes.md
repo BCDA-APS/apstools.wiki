@@ -1,3 +1,5 @@
+_tip_: When making a new release, consult the [release checklist](https://github.com/BCDA-APS/apstools/wiki/release-checklist).
+
 release | date
 --- | ---
 [1.6.11](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.6.11) | 2023-02-15
