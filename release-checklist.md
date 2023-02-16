@@ -60,18 +60,18 @@
 * [ ] Go to the new page and copy content from `/tmp/notes.md` file.  Edit as necessary.
 * [ ] Go to the apstools tags page: https://github.com/BCDA-APS/apstools/tags
 * [ ] Select the new tag for this release
-* [ ] Select the button that will create a release from this tag
+* [ ] Select the button `Create release from tag`
 * [ ] Release name same as tag name, same as new version.
 * [ ] Start the release text with the following (use the correct wiki page for the new version)
 
   ```md
   - [History of changes](/CHANGES.rst)
-  - [Release Notes](https://github.com/BCDA-APS/apstools/wiki/release-notes-1.6.11)
+  - [Release Notes](https://github.com/BCDA-APS/apstools/wiki/release-notes-VERSION_HERE)
   
   ----
   ```
 
-* [ ] Also push the green button where GitHub adds its own release notes to the release text
+* [ ] Also push the `Generate release notes` button (GitHub adds its own release notes to the release text).
 * [ ] Create the new release.
 * [ ] Visit GitHub Actions workflow to publish the docs: https://github.com/BCDA-APS/apstools/actions/workflows/pages.yml
 * [ ] Find and click the `Run workflow` dropdown button.
