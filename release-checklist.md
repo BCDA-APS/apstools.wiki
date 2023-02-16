@@ -47,7 +47,7 @@
 * [ ] Create the final release tag and push to GitHub
 * [ ] Build release notes locally for the apstools wiki
 
-  Such as for new version 1.6.11 (from 1.6.10):
+  Such as for new *milestone* 1.6.11 (from *milestone* 1.6.10):
 
   ```bash
   conda activate murky
