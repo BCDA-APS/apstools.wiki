@@ -15,6 +15,7 @@
 
 ## Release Steps
 
+* [ ] Update the `docs/source/_static/switcher.json` file for the new version and commit/push to GitHub.
 * [ ] edit `.github/scripts/define_versions.sh` so that new version will be added, commit and push
 
 * in **private** fork of https://github.com/conda-forge/apstools-feedstock
@@ -40,7 +41,6 @@
 
 ## Final Steps
 
-* [ ] Update the `docs/source/_static/switcher.json` file for the new version and commit/push to GitHub.
 * [ ] Wait for CI (GitHub Actions) to finish and confirm no problems.
 * [ ] Edit `CHANGES.rst` with the new release data and commit/push to GitHub.
 * [ ] Wait for CI (GitHub Actions) to finish and confirm no problems.
