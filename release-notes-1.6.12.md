@@ -1,20 +1,22 @@
 ## 1.6.12
 
-* **date/time**: 2023-02-16 00:56:32.000927
+* **date/time**: 2023-02-16 01:04:27.066634
 * **release**: [1.6.12](https://github.com/BCDA-APS/apstools/releases/tag/1.6.12)
 * **documentation**: https://bcda-aps.github.io/apstools/latest/
 * **milestone**: [1.6.12](https://api.github.com/repos/BCDA-APS/apstools/milestones/56)
 
 section | quantity
 ---  |  ---
-[New Tags](#tags) | 0
+[New Tags](#tags) | 1
 [Pull Requests](#pull-requests) | 0
 [Issues](#issues) | 1
 [Commits](#commits) | 7
 
 ### Tags
 
--- none --
+tag | date | commit
+---  |  ---  |  ---
+[1.6.12](https://github.com/BCDA-APS/apstools/releases/tag/1.6.12) | 2023-02-16 | [d16a525](https://github.com/BCDA-APS/apstools/commit/d16a525b7666415432677c434b254034d827cab1)
 
 ### Pull Requests
 
