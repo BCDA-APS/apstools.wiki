@@ -45,7 +45,7 @@ create_release_notes --head main OLD_MILESTONE THIS_MILESTONE GH_TOKEN 2>&1 | te
       * [ ] wait for CI to run in the feedstock
   * [ ] if errors, revise `meta.yml` and commit/push
 
-* Release
+## Release
   * [ ] Tag with new release number *and* a release candidate tag (start from `rc1`).
   * [ ] push to GitHub
   * [ ] Get the SHA256 code for the PyPI build and update `meta.yaml` (also update the version)
