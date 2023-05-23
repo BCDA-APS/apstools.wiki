@@ -13,30 +13,43 @@
 * [ ] create a pull request (PR) for the branch on GitHub and assign it to the appropriate milestone and project
 * [ ] review and revise the PR
 
-## Release Steps
+## Wiki release notes
 
+TODO:
+
+```bash
+create_release_notes --head main OLD_MILESTONE THIS_MILESTONE GH_TOKEN 2>&1 | tee /tmp/notes.md
+```
+
+## Release Candidate Steps
+
+* [ ] Finish all issues & PRs or move them to other milestones (& projects).
 * [ ] Update the `docs/source/_static/switcher.json` file for the new version and commit/push to GitHub.
-* [ ] edit `.github/scripts/define_versions.sh` so that new version will be added, commit and push
+* [ ] Edit `.github/scripts/define_versions.sh` so that new version will be added and commit/push to GitHub.
+* [ ] Edit/update the `CHANGES.rst` document for the new version and commit/push to GitHub.
 
-* in **private** fork of https://github.com/conda-forge/apstools-feedstock
-  * [ ] make a **new branch** for the new release
-  * [ ] edit `recipe/meta.yaml` file
-    * [ ] change the version on line 2
-    * can commit but don't make the PR yet to conda-forge
-  * [ ] update `conda-smithy` package: `conda update -c conda-forge conda-smithy`
-  * [ ] run `conda smithy rerender`
+* Iterate with release candidates until the process runs smoothly with no errors
+  * [ ] Create a release candidate tag (start from `rc1`) and commit/push to GitHub.
+  * [ ] In the PyPI build action (GitHub Actions) logs, note the SHA256 for the `.tar.gz` file.  
+        The SHA256 will be used in the `recipe/meta.yml` file below.
+  * [ ] Begin the conda-forge release process (if not already started) in **private** fork of https://github.com/conda-forge/apstools-feedstock
+      * [ ] make a **new branch** for the new release
+      * [ ] edit `recipe/meta.yaml` file
+        * [ ] change the version on line 2
+        * [ ] edit the sha256 on line 10 with the value from
+      * [ ] update `conda-smithy` package: `conda update -c conda-forge conda-smithy`
+      * [ ] run `conda smithy rerender`
+      * [ ] push the new branch to the private fork
+      * [ ] make the PR to conda-forge
+      * [ ] complete the check boxes on the new conda-forge feedstock PR
+      * [ ] wait for CI to run in the feedstock
+  * [ ] if errors, revise `meta.yml` and commit/push
 
-* Iterate until conda-forge CI runs with no errors (and merge is possible with green button):
-  * [ ] Finish all issues & PRs or move them to other milestones (& projects).
-  * [ ] Edit/update the `CHANGES.rst` document for the new version.
+* Release
   * [ ] Tag with new release number *and* a release candidate tag (start from `rc1`).
   * [ ] push to GitHub
-  * In the PyPI build action (GitHub Actions):
-    * [ ] Git the SHA256 code for the .tar.gz file to be uploaded to PyPI
-    * [ ] replace the sha256 value with this new one on line 10 of `meta.yaml` (above)
+  * [ ] Get the SHA256 code for the PyPI build and update `meta.yaml` (also update the version)
   * [ ] commit the feedstock branch
-  * [ ] create a PR on conda-forge for the new feedstock branch
-  * [ ] complete the check boxes on the new conda-forge feedstock PR
   * [ ] wait for CI to run in the feedstock
 
 ## Final Steps
