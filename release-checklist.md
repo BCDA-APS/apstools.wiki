@@ -30,7 +30,7 @@ create_release_notes --head main OLD_MILESTONE THIS_MILESTONE GH_TOKEN 2>&1 | te
 
 * Iterate with release candidates until the process runs smoothly with no errors
   * [ ] Create a release candidate tag (start from `rc1`) and commit/push to GitHub.
-  * [ ] In the PyPI build action (GitHub Actions) logs, note the SHA256 for the `.tar.gz` file.  
+  * [ ] In the [PyPI build action (GitHub Actions)](https://github.com/BCDA-APS/apstools/actions/workflows/upload-pypi.yml) logs, note the SHA256 for the `.tar.gz` file.  
         The SHA256 will be used in the `recipe/meta.yml` file below.
   * [ ] Begin the conda-forge release process (if not already started) in **private** fork of https://github.com/conda-forge/apstools-feedstock
       * [ ] make a **new branch** for the new release
