@@ -36,7 +36,7 @@ create_release_notes --head main OLD_MILESTONE THIS_MILESTONE GH_TOKEN 2>&1 | te
       * [ ] make a **new branch** for the new release
       * [ ] edit `recipe/meta.yaml` file
         * [ ] change the version on line 2
-        * [ ] edit the sha256 on line 10 with the value from
+        * [ ] edit the sha256 on line 2 with the value from the build of the `.tar.gz` image for PyPI
       * [ ] update `conda-smithy` package: `conda update -c conda-forge conda-smithy`
       * [ ] run `conda smithy rerender`
       * [ ] push the new branch to the private fork
