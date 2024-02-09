@@ -1,1 +1,1 @@
-No release notes created.  See the [history of changes](https://github.com/BCDA-APS/apstools/blob/main/CHANGES.rst).
+No release notes created.  See the [history of changes](https://github.com/BCDA-APS/apstools/blob/1.6.18/CHANGES.rst) for release 1.6.18.
